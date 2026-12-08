@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173b2b">
+<meta name="description" content="Hotel Vanashree, Bidri – स्वादिष्ट शाकाहारी आणि मांसाहारी जेवण. मेन्यू पाहा आणि थेट कॉल करा.">
+<title>हॉटेल वनश्री | Hotel Vanashree</title>
+<style>
+:root{--green:#173b2b;--deep:#102b20;--gold:#d9b45b;--cream:#fff8e9;--ink:#29251d;--muted:#746d60}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Devanagari",Arial,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}.topbar{background:var(--deep);color:#f9e9bd;text-align:center;padding:7px 12px;font-size:13px;letter-spacing:.2px}
+header{background:var(--green);color:white;position:sticky;top:0;z-index:5;box-shadow:0 3px 12px #0002}
+.nav{max-width:1120px;margin:auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px}.logo{width:46px;height:46px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:25px}
+.brand strong{display:block;font-size:18px;letter-spacing:.5px}.brand small{color:#ead9ad;font-size:11px}
+nav{display:flex;gap:18px;font-size:14px;color:#f8edcf}nav a:hover{color:var(--gold)}
+.call-small,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--gold);color:#1e2d20;padding:10px 17px;border-radius:7px;font-weight:800;border:0}
+.hero{min-height:490px;background:linear-gradient(90deg,rgba(12,37,26,.92),rgba(12,37,26,.63),rgba(12,37,26,.15)),url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;color:white}
+.hero-inner{max-width:1120px;width:100%;margin:auto;padding:65px 22px}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:2px;font-size:13px}.hero h1{font-size:clamp(36px,6vw,64px);line-height:1.16;margin:14px 0}.hero p{font-size:18px;max-width:570px;color:#f8f0df}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.btn-outline{border:1px solid #f5e5bd;color:white;padding:10px 17px;border-radius:7px;font-weight:700}
+section{padding:64px 18px}.wrap{max-width:1120px;margin:auto}.section-head{text-align:center;margin-bottom:32px}.section-head small{color:#98752e;font-weight:800;letter-spacing:1.5px}.section-head h2{font-size:clamp(27px,4vw,38px);color:var(--green);margin:6px 0}.section-head p{color:var(--muted);margin:0}
+.menu-tabs{display:flex;justify-content:center;gap:10px;margin:0 0 25px;flex-wrap:wrap}.tab{border:1px solid #cbbd9c;background:#fffdf7;padding:9px 22px;border-radius:30px;font-weight:800;cursor:pointer;color:var(--green)}.tab.active{background:var(--green);color:white;border-color:var(--green)}
+.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.food-card{background:#fffdf7;border:1px solid #e9dfc8;border-radius:12px;overflow:hidden;box-shadow:0 5px 18px #3b2b1010}.food-card img{width:100%;height:155px;object-fit:cover;display:block;background:#e8dfca}.food-info{padding:14px}.food-info h3{font-size:17px;margin:0 0 7px;color:var(--green)}.price{font-size:18px;font-weight:900;color:#8b6420}.tag{font-size:11px;background:#e8f0e7;color:#245337;padding:3px 8px;border-radius:20px;display:inline-block;margin-bottom:7px}
+.note{text-align:center;color:var(--muted);font-size:13px;margin-top:20px}
+.about{background:#f1ead8}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about-img{width:100%;height:330px;object-fit:cover;border-radius:14px}.about h2{font-size:34px;color:var(--green);margin:0 0 12px}.about p{color:#5f584c}.feature{display:flex;gap:12px;margin-top:13px;align-items:center}.feature b{color:var(--green)}
+.contact{background:var(--green);color:white}.contact .section-head h2{color:#f7e7bc}.contact .section-head p{color:#e0d7c4}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact-card{background:#ffffff0e;border:1px solid #ffffff30;border-radius:12px;padding:22px}.contact-card h3{color:var(--gold);margin-top:0}.contact-card p{color:#f3ead9}.contact .btn{margin-top:8px}.map-link{display:inline-block;color:var(--gold);text-decoration:underline;font-weight:700;margin-top:8px}
+footer{background:#0d241a;color:#d8ceb8;text-align:center;padding:22px 15px;font-size:13px}.sticky-call{display:none}
+@media(max-width:850px){.menu-grid{grid-template-columns:repeat(2,1fr)}nav{display:none}.about-grid{grid-template-columns:1fr}.about-img{height:250px}}
+@media(max-width:520px){.hero{min-height:430px}.hero-inner{padding:55px 20px}.hero p{font-size:16px}.menu-grid{gap:11px}.food-card img{height:125px}.food-info{padding:11px}.food-info h3{font-size:15px}.price{font-size:16px}section{padding:48px 14px}.contact-grid{grid-template-columns:1fr}.call-small{padding:9px 12px;font-size:13px}.brand strong{font-size:16px}.sticky-call{display:flex;position:fixed;bottom:12px;left:12px;right:12px;z-index:10;box-shadow:0 5px 18px #0004}.sticky-call .btn{width:100%;padding:14px;font-size:16px}footer{padding-bottom:82px}}
+</style>
+</head>
+<body>
+<div class="topbar">आपले मनःपूर्वक स्वागत आहे • घरगुती चव, आपुलकीची सेवा</div>
+<header><div class="nav">
+  <a class="brand" href="#home"><span class="logo">✿</span><span><strong>हॉटेल वनश्री</strong><small>HOTEL VANASHREE</small></span></a>
+  <nav><a href="#home">मुख्यपृष्ठ</a><a href="#menu">मेन्यू</a><a href="#about">आमच्याबद्दल</a><a href="#contact">संपर्क</a></nav>
+  <a class="call-small" href="tel:+919168929073">☎ कॉल करा</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+  <div class="eyebrow">HOTEL VANASHREE • BIDRI</div>
+  <h1>चव घरगुती,<br>आठवण कायमची!</h1>
+  <p>शाकाहारी आणि मांसाहारी पदार्थांचा मनसोक्त आस्वाद घ्या. आपल्या कुटुंबासोबत स्वादिष्ट जेवणासाठी आजच भेट द्या.</p>
+  <div class="hero-actions"><a class="btn" href="tel:+919168929073">☎  91689 29073</a><a class="btn-outline" href="tel:+919423609073">☎ 94236 09073</a><a class="btn-outline" href="#menu">मेन्यू पाहा ↓</a></div>
+</div></section>
+
+<section id="menu"><div class="wrap">
+  <div class="section-head"><small>आमचा खास मेन्यू</small><h2>स्वादिष्ट पदार्थ</h2><p>तुमच्या आवडीचा पदार्थ निवडा आणि हॉटेलमध्ये भेट द्या.</p></div>
+  <div class="menu-tabs"><button class="tab active" data-kind="all">सर्व पदार्थ</button><button class="tab" data-kind="veg">शाकाहारी</button><button class="tab" data-kind="nonveg">मांसाहारी</button></div>
+  <div class="menu-grid">
+    <article class="food-card" data-kind="nonveg"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80" alt="चिकन थाळी"><div class="food-info"><span class="tag">मांसाहारी</span><h3>गावरान चिकन थाळी</h3><div class="price">₹250</div></div></article>
+    <article class="food-card" data-kind="nonveg"><img src="https://images.unsplash.com/photo-1545247181-516773cae754?auto=format&fit=crop&w=700&q=80" alt="मटण थाळी"><div class="food-info"><span class="tag">मांसाहारी</span><h3>मटण थाळी</h3><div class="price">₹300</div></div></article>
+    <article class="food-card" data-kind="veg"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80" alt="शाकाहारी थाळी"><div class="food-info"><span class="tag">शाकाहारी</span><h3>शाकाहारी थाळी</h3><div class="price">₹220</div></div></article>
+    <article class="food-card" data-kind="nonveg"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=80" alt="अंडा करी"><div class="food-info"><span class="tag">मांसाहारी</span><h3>आंदागिरी थाळी</h3><div class="price">₹160</div></div></article>
+  </div>
+  <p class="note">मेन्यू आणि दरांमध्ये बदल होऊ शकतो. सध्याच्या दरांसाठी कृपया फोनवर चौकशी करा.</p>
+</div></section>
+
+<section class="about" id="about"><div class="wrap about-grid">
+  <img class="about-img" src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=85" alt="रेस्टॉरंटमधील जेवणाचा अनुभव">
+  <div><small style="color:#98752e;font-weight:800;letter-spacing:1px">आमच्याबद्दल</small><h2>हॉटेल वनश्रीमध्ये आपले स्वागत आहे</h2><p>चविष्ट जेवण, आपुलकीची सेवा आणि कुटुंबासोबत आनंदाचे क्षण — हाच आमचा प्रयत्न. शाकाहारी तसेच मांसाहारी पदार्थांसाठी आजच भेट द्या.</p>
+    <div class="feature"><span>✦</span><b>चविष्ट शाकाहारी आणि मांसाहारी पदार्थ</b></div>
+    <div class="feature"><span>✦</span><b>कुटुंब आणि मित्रांसोबत जेवणासाठी</b></div>
+    <div class="feature"><span>✦</span><b>बिद्री–गारगोटी मुख्य रस्त्यावर</b></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="section-head"><small>आमच्याशी संपर्क साधा</small><h2>चौकशीसाठी फोन करा</h2><p>मेन्यू, उपलब्धता किंवा इतर माहितीसाठी आम्हाला थेट कॉल करा.</p></div>
+  <div class="contact-grid">
+    <div class="contact-card"><h3>☎ फोन नंबर</h3><p>हॉटेल वनश्री</p><p style="font-size:22px;font-weight:800;color:white">91689 29073</p><a class="btn" href="tel:+919168929073">पहिल्या नंबरवर कॉल करा</a><p style="font-size:22px;font-weight:800;color:white;margin-bottom:8px">94236 09073</p><a class="btn" href="tel:+919423609073">दुसऱ्या नंबरवर कॉल करा</a></div>
+    <div class="contact-card"><h3>⌖ आमचा पत्ता</h3><p>हॉटेल वनश्री,<br>बिद्री–गारगोटी मुख्य रस्ता, मुडल तिट्टा,<br>ता. कागल, जि. कोल्हापूर, महाराष्ट्र – 416208</p><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hotel+Vanashree+Bidri+Gargoti+Main+Road+Mudal+Titta+Kagal+Kolhapur">Google Maps वर मार्ग पहा ↗</a></div>
+  </div>
+</div></section>
+</main>
+<footer>© 2026 Hotel Vanashree • बिद्री, कोल्हापूर<br>आपले स्वागत आहे. पुन्हा नक्की भेट द्या!</footer>
+<div class="sticky-call" style="gap:8px"><a class="btn" style="flex:1" href="tel:+919168929073">☎ 91689 29073</a><a class="btn" style="flex:1" href="tel:+919423609073">☎ 94236 09073</a></div>
+<script>
+document.querySelectorAll('.tab').forEach(button=>{
+  button.addEventListener('click',()=>{
+    document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+    button.classList.add('active');
+    const kind=button.dataset.kind;
+    document.querySelectorAll('.food-card').forEach(card=>{
+      card.style.display=(kind==='all'||card.dataset.kind===kind)?'':'none';
+    });
+  });
+});
+</script>
+</body></html>
